@@ -1,0 +1,17 @@
+{
+  "name": "beauty-harmony-tgbot",
+  "version": "1.0.0",
+  "description": "Telegram bot for Beauty Harmony Uzum Market catalog",
+  "type": "module",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "scrape": "node scripts/scrape-uzum-catalog.mjs",
+    "upload": "node scripts/upload-products.mjs",
+    "sync:catalog": "npm run scrape && npm run upload"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "telegraf": "^4.16.3"
+  }
+}
